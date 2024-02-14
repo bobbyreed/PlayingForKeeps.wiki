@@ -1,4 +1,4 @@
-*>  physics based is whats interesting
+*>physics based is what's interesting
 > * lighting is critical to making the levels look better and not like stuff was just dropped in
 > * bobby liked bouncing the coin off of more stuff
 > * ability to catch coins or re-catch coins
